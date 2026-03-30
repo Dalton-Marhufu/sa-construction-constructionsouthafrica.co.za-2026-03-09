@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Construction Companies SA — Redesign Concept</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">
+        <span class="brand-mark">CSA</span>
+        <div>
+          <strong>Construction Companies SA</strong>
+          <small>Redesign concept</small>
+        </div>
+      </div>
+      <nav>
+        <a href="#categories">Categories</a>
+        <a href="#how">How it works</a>
+        <a href="#featured">Featured</a>
+        <a href="#quote" class="btn btn-sm">Request Quotes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Find vetted construction businesses faster</p>
+          <h1>South Africa’s cleaner, faster way to find builders and contractors.</h1>
+          <p class="lead">Built for busy project owners who need trusted construction partners without digging through cluttered listings.</p>
+          <div class="hero-actions">
+            <a href="#quote" class="btn">Get 3 Quotes</a>
+            <a href="#categories" class="btn btn-ghost">Browse Categories</a>
+          </div>
+          <ul class="trust-row">
+            <li>Verified listing badges</li>
+            <li>Province-based matching</li>
+            <li>Fast quote requests</li>
+          </ul>
+        </div>
+        <div class="search-card">
+          <h2>Start your search</h2>
+          <form id="searchForm">
+            <label>What do you need?
+              <select>
+                <option>General builder</option>
+                <option>Civil contractor</option>
+                <option>Renovation specialist</option>
+                <option>Roofing contractor</option>
+              </select>
+            </label>
+            <label>Province
+              <select>
+                <option>Gauteng</option>
+                <option>Western Cape</option>
+                <option>KwaZulu-Natal</option>
+                <option>Eastern Cape</option>
+              </select>
+            </label>
+            <label>Project size
+              <select>
+                <option>Small residential</option>
+                <option>Medium commercial</option>
+                <option>Large industrial</option>
+              </select>
+            </label>
+            <button class="btn btn-block" type="submit">Show Matching Companies</button>
+          </form>
+          <p id="searchResult" class="form-note">Tip: guide the user to one clear next step, not fifty equal options.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div><strong>2,300+</strong><span>Business listings</span></div>
+        <div><strong>9</strong><span>Province filters</span></div>
+        <div><strong>24h</strong><span>Target response window</span></div>
+        <div><strong>Top-rated</strong><span>Featured contractors</span></div>
+      </div>
+    </section>
+
+    <section id="categories" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Popular searches</p>
+          <h2>Browse by category, not by chaos.</h2>
+        </div>
+        <div class="cards">
+          <article class="card"><h3>Building Contractors</h3><p>Residential and commercial builders with clear specialties.</p></article>
+          <article class="card"><h3>Civil Works</h3><p>Roads, earthworks, infrastructure, and municipal projects.</p></article>
+          <article class="card"><h3>Renovations</h3><p>Home upgrades, extensions, and interior fit-outs.</p></article>
+          <article class="card"><h3>Suppliers</h3><p>Materials, plant hire, and equipment partners in one place.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2>A simpler path from search to shortlist.</h2>
+        </div>
+        <div class="steps">
+          <div class="step"><span>1</span><h3>Choose your service</h3><p>Select the contractor type and province.</p></div>
+          <div class="step"><span>2</span><h3>Review verified options</h3><p>Compare featured listings, trust badges, and specialties.</p></div>
+          <div class="step"><span>3</span><h3>Request quotes</h3><p>Send one enquiry and get matched faster.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Featured listings</p>
+          <h2>Highlight the best options first.</h2>
+        </div>
+        <div class="featured-grid">
+          <article class="feature-card">
+            <span class="badge">Verified</span>
+            <h3>UrbanBuild Gauteng</h3>
+            <p>Commercial builds, fit-outs, and project management.</p>
+            <a href="#quote">Request quote</a>
+          </article>
+          <article class="feature-card">
+            <span class="badge">Top Rated</span>
+            <h3>CapeCraft Projects</h3>
+            <p>Renovations and residential construction in the Western Cape.</p>
+            <a href="#quote">Request quote</a>
+          </article>
+          <article class="feature-card">
+            <span class="badge">Fast Response</span>
+            <h3>KZN Civil Works</h3>
+            <p>Infrastructure and municipal work with dedicated teams.</p>
+            <a href="#quote">Request quote</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quote" class="section cta-section">
+      <div class="container cta-grid">
+        <div>
+          <p class="eyebrow">Lead capture</p>
+          <h2>Request three matched quotes.</h2>
+          <p>Use a single, obvious CTA that turns browsing into action.</p>
+        </div>
+        <form id="quoteForm" class="quote-form">
+          <input type="text" placeholder="Your name" required>
+          <input type="email" placeholder="Email address" required>
+          <input type="text" placeholder="Project location" required>
+          <textarea placeholder="Tell us what you need"></textarea>
+          <button class="btn btn-block" type="submit">Request My Quotes</button>
+          <p id="quoteResult" class="form-note"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
